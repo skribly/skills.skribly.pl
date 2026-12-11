@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="809" height="504" viewBox="0 0 809 504">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;fill:#ece9e2;white-space:pre}.a{fill:#f5b653;font-weight:700}.p{fill:#e9cf9c}.k{fill:#ffd27a}.g{fill:#86dca0}.b{fill:#ff9e86;font-weight:700}.h{fill:#f5b653}.d{fill:#a3a7b0}.t{fill:#a3a7b0;font-size:12px}</style>
+<rect width="809" height="504" rx="10" fill="#0c0d10"/>
+<rect x=".5" y=".5" width="808" height="503" rx="10" fill="none" stroke="#2a2e37"/>
+<path d="M0 10a10 10 0 0 1 10-10h789a10 10 0 0 1 10 10v24h-809z" fill="#17181d"/>
+<circle cx="18" cy="17" r="5.5" fill="#3a3d45"/><circle cx="36" cy="17" r="5.5" fill="#3a3d45"/><circle cx="54" cy="17" r="5.5" fill="#3a3d45"/><text class="t" x="404.5" y="21" text-anchor="middle">agent-skills init --dry-run · ~/code/shop</text>
+<clipPath id="v"><rect x="0" y="51" width="809" height="449"/></clipPath><g clip-path="url(#v)"><g class="v" transform="translate(0 -120)">
+<text x="18" y="66"><tspan class="a">~/code/shop $ </tspan>agent-skills init --dry-run --agents claude,codex</text>
+<text x="18" y="86"><tspan class="h">Dry run: agent-skills init in ~/code/shop</tspan></text>
+<text x="18" y="106"></text>
+<text x="18" y="126"><tspan class="h">Found: javascript, vite, react · npm · stack tags web, node</tspan></text>
+<text x="18" y="146">Commands: install `npm install` · dev `npm run dev` · build `npm run build` · test `npm run</text>
+<text x="18" y="166">  test` · lint `npm run lint`</text>
+<text x="18" y="186">Conventions: commits conventional, in en, base main</text>
+<text x="18" y="206">Profile: <tspan class="p">.skribly/project.json</tspan>: would be created</text>
+<text x="18" y="226"><tspan class="h">Agents: claude, codex (chosen with --agents)</tspan></text>
+<text x="18" y="246">Skills: <tspan class="k">50</tspan> for this project, <tspan class="k">100</tspan> folder(s) would be added or updated</text>
+<text x="18" y="266">Left out (<tspan class="k">8</tspan>): api-tests (needs backend), backend-tests (needs backend), db-migrations (needs</text>
+<text x="18" y="286">  database), docker (needs docker), load-test (needs backend), perf-backend (needs backend),</text>
+<text x="18" y="306">  seed (needs skribly-app), slice (needs skribly-app)</text>
+<text x="18" y="326">Work folders: <tspan class="p">.tasks/plans/README.md</tspan> would write, <tspan class="p">.tasks/specs/README.md</tspan> would write (add</text>
+<text x="18" y="346">  .tasks/ to .gitignore to keep them local)</text>
+<text x="18" y="366">Vendor skills (not installed; the vendor's own, read the licence): React</text>
+<text x="18" y="386">  <tspan class="p">vercel-labs/agent-skills</tspan> (MIT (in each skill; none at repository level))</text>
+<text x="18" y="406">  install: agent-skills install <tspan class="p">vercel-labs/agent-skills</tspan> --target claude,codex --scope</text>
+<text x="18" y="426">    project</text>
+<text x="18" y="446">Docs index: <tspan class="p">AGENTS.md</tspan> would be created · React <tspan class="k">19</tspan>.<tspan class="k">2</tspan>.<tspan class="k">0</tspan>, Vite <tspan class="k">7</tspan>.<tspan class="k">2</tspan>.<tspan class="k">0</tspan>, Vitest <tspan class="k">4</tspan>.<tspan class="k">0</tspan>.<tspan class="k">0</tspan></text>
+<text x="18" y="466"></text>
+<text x="18" y="486"><tspan class="h">Dry run: 104 change(s) would be made, nothing was written.</tspan></text>
+<text x="18" y="506"><tspan class="h">Next: ask your agent to run the train-skills skill (/train-skills, $train-skills in Codex);</tspan></text>
+<text x="18" y="526">  it reads <tspan class="p">.skribly/project.json</tspan>, runs the checks once and records what it learns after your</text>
+<text x="18" y="546">  OK.</text>
+<text x="18" y="566"><tspan class="h">Undo: agent-skills uninstall --target all --project &quot;~/code/shop&quot; · one skill: agent-skills</tspan></text>
+<text x="18" y="586">  project disable &lt;skill&gt;</text>
+<text x="18" y="606"><tspan class="a">~/code/shop $ </tspan></text>
+</g></g>
+</svg>
