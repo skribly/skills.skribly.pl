@@ -168,8 +168,8 @@ var e = {
 			pl: `Tu mieszkają zasady`
 		},
 		url: {
-			en: `https://skribly.pl/apps/agent-skills/`,
-			pl: `https://skribly.pl/pl/apps/agent-skills/`
+			en: `https://skills.skribly.pl/`,
+			pl: `https://skills.skribly.pl/pl/`
 		},
 		...e.skills
 	},
