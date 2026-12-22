@@ -4,7 +4,7 @@
 <rect x=".5" y=".5" width="808" height="503" rx="10" fill="none" stroke="#2a2e37"/>
 <path d="M0 10a10 10 0 0 1 10-10h789a10 10 0 0 1 10 10v24h-809z" fill="#17181d"/>
 <circle cx="18" cy="17" r="5.5" fill="#3a3d45"/><circle cx="36" cy="17" r="5.5" fill="#3a3d45"/><circle cx="54" cy="17" r="5.5" fill="#3a3d45"/><text class="t" x="404.5" y="21" text-anchor="middle">agent-skills install · ~/code/shop</text>
-<clipPath id="v"><rect x="0" y="51" width="809" height="449"/></clipPath><g clip-path="url(#v)"><g class="v" transform="translate(0 -2020)">
+<clipPath id="v"><rect x="0" y="51" width="809" height="449"/></clipPath><g clip-path="url(#v)"><g class="v" transform="translate(0 -2100)">
 <text x="18" y="66"><tspan class="a">~/code/shop $ </tspan>agent-skills install --target claude,codex</text>
 <text x="18" y="86">install claude, codex · scope user · link · format skills</text>
 <text x="18" y="106"><tspan class="g">+ ~/.claude/skills/adr (claude; link -&gt; ~/agent-skills/skills/adr)</tspan></text>
@@ -44,89 +44,93 @@
 <text x="18" y="786"><tspan class="g">+ ~/.claude/skills/plan-step (claude; link -&gt; ~/agent-skills/skills/plan-step)</tspan></text>
 <text x="18" y="806"><tspan class="g">+ ~/.claude/skills/project (claude; link -&gt; ~/agent-skills/skills/project)</tspan></text>
 <text x="18" y="826"><tspan class="g">+ ~/.claude/skills/project-docs (claude; link -&gt; ~/agent-skills/skills/project-docs)</tspan></text>
-<text x="18" y="846"><tspan class="g">+ ~/.claude/skills/record-docs (claude; link -&gt; ~/agent-skills/skills/record-docs)</tspan></text>
-<text x="18" y="866"><tspan class="g">+ ~/.claude/skills/refactor (claude; link -&gt; ~/agent-skills/skills/refactor)</tspan></text>
-<text x="18" y="886"><tspan class="g">+ ~/.claude/skills/release (claude; copy, skill, manual only)</tspan></text>
-<text x="18" y="906"><tspan class="g">+ ~/.claude/skills/release-notes (claude; link -&gt; ~/agent-skills/skills/release-notes)</tspan></text>
-<text x="18" y="926"><tspan class="g">+ ~/.claude/skills/report (claude; link -&gt; ~/agent-skills/skills/report)</tspan></text>
-<text x="18" y="946"><tspan class="g">+ ~/.claude/skills/review (claude; link -&gt; ~/agent-skills/skills/review)</tspan></text>
-<text x="18" y="966"><tspan class="g">+ ~/.claude/skills/run-step (claude; copy, skill, manual only)</tspan></text>
-<text x="18" y="986"><tspan class="g">+ ~/.claude/skills/security-audit (claude; link -&gt; ~/agent-skills/skills/security-audit)</tspan></text>
-<text x="18" y="1006"><tspan class="g">+ ~/.claude/skills/seed (claude; link -&gt; ~/agent-skills/skills/seed)</tspan></text>
-<text x="18" y="1026"><tspan class="g">+ ~/.claude/skills/seo-audit (claude; link -&gt; ~/agent-skills/skills/seo-audit)</tspan></text>
-<text x="18" y="1046"><tspan class="g">+ ~/.claude/skills/slice (claude; link -&gt; ~/agent-skills/skills/slice)</tspan></text>
-<text x="18" y="1066"><tspan class="g">+ ~/.claude/skills/spec (claude; link -&gt; ~/agent-skills/skills/spec)</tspan></text>
-<text x="18" y="1086"><tspan class="g">+ ~/.claude/skills/standard (claude; link -&gt; ~/agent-skills/skills/standard)</tspan></text>
-<text x="18" y="1106"><tspan class="g">+ ~/.claude/skills/task (claude; link -&gt; ~/agent-skills/skills/task)</tspan></text>
-<text x="18" y="1126"><tspan class="g">+ ~/.claude/skills/test-loop (claude; link -&gt; ~/agent-skills/skills/test-loop)</tspan></text>
-<text x="18" y="1146"><tspan class="g">+ ~/.claude/skills/token-saver (claude; link -&gt; ~/agent-skills/skills/token-saver)</tspan></text>
-<text x="18" y="1166"><tspan class="g">+ ~/.claude/skills/tracker-write (claude; copy, skill, manual only)</tspan></text>
-<text x="18" y="1186"><tspan class="g">+ ~/.claude/skills/train-skills (claude; link -&gt; ~/agent-skills/skills/train-skills)</tspan></text>
-<text x="18" y="1206"><tspan class="g">+ ~/.claude/skills/upgrade (claude; link -&gt; ~/agent-skills/skills/upgrade)</tspan></text>
-<text x="18" y="1226"><tspan class="g">+ ~/.claude/skills/verify (claude; link -&gt; ~/agent-skills/skills/verify)</tspan></text>
-<text x="18" y="1246"><tspan class="g">+ ~/.claude/skills/wcag-audit (claude; link -&gt; ~/agent-skills/skills/wcag-audit)</tspan></text>
-<text x="18" y="1266"><tspan class="g">+ ~/.claude/skills/writing (claude; link -&gt; ~/agent-skills/skills/writing)</tspan></text>
-<text x="18" y="1286"><tspan class="g">+ ~/.agents/skills/adr (codex; link -&gt; ~/agent-skills/skills/adr)</tspan></text>
-<text x="18" y="1306"><tspan class="g">+ ~/.agents/skills/agent-config-audit (codex; link -&gt;</tspan></text>
-<text x="18" y="1326">  ~/<tspan class="p">agent-skills/skills/agent-config-audit</tspan>)</text>
-<text x="18" y="1346"><tspan class="g">+ ~/.agents/skills/api-tests (codex; link -&gt; ~/agent-skills/skills/api-tests)</tspan></text>
-<text x="18" y="1366"><tspan class="g">+ ~/.agents/skills/backend-tests (codex; link -&gt; ~/agent-skills/skills/backend-tests)</tspan></text>
-<text x="18" y="1386"><tspan class="g">+ ~/.agents/skills/blast-radius (codex; link -&gt; ~/agent-skills/skills/blast-radius)</tspan></text>
-<text x="18" y="1406"><tspan class="g">+ ~/.agents/skills/browser-check (codex; link -&gt; ~/agent-skills/skills/browser-check)</tspan></text>
-<text x="18" y="1426"><tspan class="g">+ ~/.agents/skills/ci-setup (codex; link -&gt; ~/agent-skills/skills/ci-setup)</tspan></text>
-<text x="18" y="1446"><tspan class="g">+ ~/.agents/skills/commit (codex; copy, shared skill, manual only)</tspan></text>
-<text x="18" y="1466"><tspan class="g">+ ~/.agents/skills/correct (codex; link -&gt; ~/agent-skills/skills/correct)</tspan></text>
-<text x="18" y="1486"><tspan class="g">+ ~/.agents/skills/db-migrations (codex; link -&gt; ~/agent-skills/skills/db-migrations)</tspan></text>
-<text x="18" y="1506"><tspan class="g">+ ~/.agents/skills/debug (codex; link -&gt; ~/agent-skills/skills/debug)</tspan></text>
-<text x="18" y="1526"><tspan class="g">+ ~/.agents/skills/deps-update (codex; link -&gt; ~/agent-skills/skills/deps-update)</tspan></text>
-<text x="18" y="1546"><tspan class="g">+ ~/.agents/skills/design-review (codex; link -&gt; ~/agent-skills/skills/design-review)</tspan></text>
-<text x="18" y="1566"><tspan class="g">+ ~/.agents/skills/deslop (codex; link -&gt; ~/agent-skills/skills/deslop)</tspan></text>
-<text x="18" y="1586"><tspan class="g">+ ~/.agents/skills/docker (codex; link -&gt; ~/agent-skills/skills/docker)</tspan></text>
-<text x="18" y="1606"><tspan class="g">+ ~/.agents/skills/docs-sync (codex; link -&gt; ~/agent-skills/skills/docs-sync)</tspan></text>
-<text x="18" y="1626"><tspan class="g">+ ~/.agents/skills/e2e-check (codex; link -&gt; ~/agent-skills/skills/e2e-check)</tspan></text>
-<text x="18" y="1646"><tspan class="g">+ ~/.agents/skills/e2e-tests (codex; link -&gt; ~/agent-skills/skills/e2e-tests)</tspan></text>
-<text x="18" y="1666"><tspan class="g">+ ~/.agents/skills/estimate (codex; link -&gt; ~/agent-skills/skills/estimate)</tspan></text>
-<text x="18" y="1686"><tspan class="g">+ ~/.agents/skills/framework-guide (codex; link -&gt; ~/agent-skills/skills/framework-guide)</tspan></text>
-<text x="18" y="1706"><tspan class="g">+ ~/.agents/skills/gate-convention (codex; link -&gt; ~/agent-skills/skills/gate-convention)</tspan></text>
-<text x="18" y="1726"><tspan class="g">+ ~/.agents/skills/guide-tests (codex; link -&gt; ~/agent-skills/skills/guide-tests)</tspan></text>
-<text x="18" y="1746"><tspan class="g">+ ~/.agents/skills/handoff (codex; link -&gt; ~/agent-skills/skills/handoff)</tspan></text>
-<text x="18" y="1766"><tspan class="g">+ ~/.agents/skills/i18n (codex; link -&gt; ~/agent-skills/skills/i18n)</tspan></text>
-<text x="18" y="1786"><tspan class="g">+ ~/.agents/skills/improve (codex; link -&gt; ~/agent-skills/skills/improve)</tspan></text>
-<text x="18" y="1806"><tspan class="g">+ ~/.agents/skills/learn (codex; link -&gt; ~/agent-skills/skills/learn)</tspan></text>
-<text x="18" y="1826"><tspan class="g">+ ~/.agents/skills/load-test (codex; link -&gt; ~/agent-skills/skills/load-test)</tspan></text>
-<text x="18" y="1846"><tspan class="g">+ ~/.agents/skills/merge (codex; copy, shared skill, manual only)</tspan></text>
-<text x="18" y="1866"><tspan class="g">+ ~/.agents/skills/newsletter (codex; copy, shared skill, manual only)</tspan></text>
-<text x="18" y="1886"><tspan class="g">+ ~/.agents/skills/orchestrate (codex; link -&gt; ~/agent-skills/skills/orchestrate)</tspan></text>
-<text x="18" y="1906"><tspan class="g">+ ~/.agents/skills/pagespeed (codex; link -&gt; ~/agent-skills/skills/pagespeed)</tspan></text>
-<text x="18" y="1926"><tspan class="g">+ ~/.agents/skills/perf-backend (codex; link -&gt; ~/agent-skills/skills/perf-backend)</tspan></text>
-<text x="18" y="1946"><tspan class="g">+ ~/.agents/skills/plan (codex; link -&gt; ~/agent-skills/skills/plan)</tspan></text>
-<text x="18" y="1966"><tspan class="g">+ ~/.agents/skills/plan-step (codex; link -&gt; ~/agent-skills/skills/plan-step)</tspan></text>
-<text x="18" y="1986"><tspan class="g">+ ~/.agents/skills/project (codex; link -&gt; ~/agent-skills/skills/project)</tspan></text>
-<text x="18" y="2006"><tspan class="g">+ ~/.agents/skills/project-docs (codex; link -&gt; ~/agent-skills/skills/project-docs)</tspan></text>
-<text x="18" y="2026"><tspan class="g">+ ~/.agents/skills/record-docs (codex; link -&gt; ~/agent-skills/skills/record-docs)</tspan></text>
-<text x="18" y="2046"><tspan class="g">+ ~/.agents/skills/refactor (codex; link -&gt; ~/agent-skills/skills/refactor)</tspan></text>
-<text x="18" y="2066"><tspan class="g">+ ~/.agents/skills/release (codex; copy, shared skill, manual only)</tspan></text>
-<text x="18" y="2086"><tspan class="g">+ ~/.agents/skills/release-notes (codex; link -&gt; ~/agent-skills/skills/release-notes)</tspan></text>
-<text x="18" y="2106"><tspan class="g">+ ~/.agents/skills/report (codex; link -&gt; ~/agent-skills/skills/report)</tspan></text>
-<text x="18" y="2126"><tspan class="g">+ ~/.agents/skills/review (codex; link -&gt; ~/agent-skills/skills/review)</tspan></text>
-<text x="18" y="2146"><tspan class="g">+ ~/.agents/skills/run-step (codex; copy, shared skill, manual only)</tspan></text>
-<text x="18" y="2166"><tspan class="g">+ ~/.agents/skills/security-audit (codex; link -&gt; ~/agent-skills/skills/security-audit)</tspan></text>
-<text x="18" y="2186"><tspan class="g">+ ~/.agents/skills/seed (codex; link -&gt; ~/agent-skills/skills/seed)</tspan></text>
-<text x="18" y="2206"><tspan class="g">+ ~/.agents/skills/seo-audit (codex; link -&gt; ~/agent-skills/skills/seo-audit)</tspan></text>
-<text x="18" y="2226"><tspan class="g">+ ~/.agents/skills/slice (codex; link -&gt; ~/agent-skills/skills/slice)</tspan></text>
-<text x="18" y="2246"><tspan class="g">+ ~/.agents/skills/spec (codex; link -&gt; ~/agent-skills/skills/spec)</tspan></text>
-<text x="18" y="2266"><tspan class="g">+ ~/.agents/skills/standard (codex; link -&gt; ~/agent-skills/skills/standard)</tspan></text>
-<text x="18" y="2286"><tspan class="g">+ ~/.agents/skills/task (codex; link -&gt; ~/agent-skills/skills/task)</tspan></text>
-<text x="18" y="2306"><tspan class="g">+ ~/.agents/skills/test-loop (codex; link -&gt; ~/agent-skills/skills/test-loop)</tspan></text>
-<text x="18" y="2326"><tspan class="g">+ ~/.agents/skills/token-saver (codex; link -&gt; ~/agent-skills/skills/token-saver)</tspan></text>
-<text x="18" y="2346"><tspan class="g">+ ~/.agents/skills/tracker-write (codex; copy, shared skill, manual only)</tspan></text>
-<text x="18" y="2366"><tspan class="g">+ ~/.agents/skills/train-skills (codex; link -&gt; ~/agent-skills/skills/train-skills)</tspan></text>
-<text x="18" y="2386"><tspan class="g">+ ~/.agents/skills/upgrade (codex; link -&gt; ~/agent-skills/skills/upgrade)</tspan></text>
-<text x="18" y="2406"><tspan class="g">+ ~/.agents/skills/verify (codex; link -&gt; ~/agent-skills/skills/verify)</tspan></text>
-<text x="18" y="2426"><tspan class="g">+ ~/.agents/skills/wcag-audit (codex; link -&gt; ~/agent-skills/skills/wcag-audit)</tspan></text>
-<text x="18" y="2446"><tspan class="g">+ ~/.agents/skills/writing (codex; link -&gt; ~/agent-skills/skills/writing)</tspan></text>
-<text x="18" y="2466"><tspan class="k">116</tspan> change(s).</text>
-<text x="18" y="2486">Try it: claude: /task <tspan class="k">123</tspan> · codex: $task <tspan class="k">123</tspan></text>
-<text x="18" y="2506"><tspan class="a">~/code/shop $ </tspan></text>
+<text x="18" y="846"><tspan class="g">+ ~/.claude/skills/prove-tests (claude; link -&gt; ~/agent-skills/skills/prove-tests)</tspan></text>
+<text x="18" y="866"><tspan class="g">+ ~/.claude/skills/record-docs (claude; link -&gt; ~/agent-skills/skills/record-docs)</tspan></text>
+<text x="18" y="886"><tspan class="g">+ ~/.claude/skills/refactor (claude; link -&gt; ~/agent-skills/skills/refactor)</tspan></text>
+<text x="18" y="906"><tspan class="g">+ ~/.claude/skills/release (claude; copy, skill, manual only)</tspan></text>
+<text x="18" y="926"><tspan class="g">+ ~/.claude/skills/release-notes (claude; link -&gt; ~/agent-skills/skills/release-notes)</tspan></text>
+<text x="18" y="946"><tspan class="g">+ ~/.claude/skills/report (claude; link -&gt; ~/agent-skills/skills/report)</tspan></text>
+<text x="18" y="966"><tspan class="g">+ ~/.claude/skills/review (claude; link -&gt; ~/agent-skills/skills/review)</tspan></text>
+<text x="18" y="986"><tspan class="g">+ ~/.claude/skills/run-step (claude; copy, skill, manual only)</tspan></text>
+<text x="18" y="1006"><tspan class="g">+ ~/.claude/skills/security-audit (claude; link -&gt; ~/agent-skills/skills/security-audit)</tspan></text>
+<text x="18" y="1026"><tspan class="g">+ ~/.claude/skills/seed (claude; link -&gt; ~/agent-skills/skills/seed)</tspan></text>
+<text x="18" y="1046"><tspan class="g">+ ~/.claude/skills/seo-audit (claude; link -&gt; ~/agent-skills/skills/seo-audit)</tspan></text>
+<text x="18" y="1066"><tspan class="g">+ ~/.claude/skills/slice (claude; link -&gt; ~/agent-skills/skills/slice)</tspan></text>
+<text x="18" y="1086"><tspan class="g">+ ~/.claude/skills/spec (claude; link -&gt; ~/agent-skills/skills/spec)</tspan></text>
+<text x="18" y="1106"><tspan class="g">+ ~/.claude/skills/standard (claude; link -&gt; ~/agent-skills/skills/standard)</tspan></text>
+<text x="18" y="1126"><tspan class="g">+ ~/.claude/skills/task (claude; link -&gt; ~/agent-skills/skills/task)</tspan></text>
+<text x="18" y="1146"><tspan class="g">+ ~/.claude/skills/test-loop (claude; link -&gt; ~/agent-skills/skills/test-loop)</tspan></text>
+<text x="18" y="1166"><tspan class="g">+ ~/.claude/skills/token-saver (claude; link -&gt; ~/agent-skills/skills/token-saver)</tspan></text>
+<text x="18" y="1186"><tspan class="g">+ ~/.claude/skills/tracker-write (claude; copy, skill, manual only)</tspan></text>
+<text x="18" y="1206"><tspan class="g">+ ~/.claude/skills/train-skills (claude; link -&gt; ~/agent-skills/skills/train-skills)</tspan></text>
+<text x="18" y="1226"><tspan class="g">+ ~/.claude/skills/upgrade (claude; link -&gt; ~/agent-skills/skills/upgrade)</tspan></text>
+<text x="18" y="1246"><tspan class="g">+ ~/.claude/skills/verify (claude; link -&gt; ~/agent-skills/skills/verify)</tspan></text>
+<text x="18" y="1266"><tspan class="g">+ ~/.claude/skills/vet-dependency (claude; link -&gt; ~/agent-skills/skills/vet-dependency)</tspan></text>
+<text x="18" y="1286"><tspan class="g">+ ~/.claude/skills/wcag-audit (claude; link -&gt; ~/agent-skills/skills/wcag-audit)</tspan></text>
+<text x="18" y="1306"><tspan class="g">+ ~/.claude/skills/writing (claude; link -&gt; ~/agent-skills/skills/writing)</tspan></text>
+<text x="18" y="1326"><tspan class="g">+ ~/.agents/skills/adr (codex; link -&gt; ~/agent-skills/skills/adr)</tspan></text>
+<text x="18" y="1346"><tspan class="g">+ ~/.agents/skills/agent-config-audit (codex; link -&gt;</tspan></text>
+<text x="18" y="1366">  ~/<tspan class="p">agent-skills/skills/agent-config-audit</tspan>)</text>
+<text x="18" y="1386"><tspan class="g">+ ~/.agents/skills/api-tests (codex; link -&gt; ~/agent-skills/skills/api-tests)</tspan></text>
+<text x="18" y="1406"><tspan class="g">+ ~/.agents/skills/backend-tests (codex; link -&gt; ~/agent-skills/skills/backend-tests)</tspan></text>
+<text x="18" y="1426"><tspan class="g">+ ~/.agents/skills/blast-radius (codex; link -&gt; ~/agent-skills/skills/blast-radius)</tspan></text>
+<text x="18" y="1446"><tspan class="g">+ ~/.agents/skills/browser-check (codex; link -&gt; ~/agent-skills/skills/browser-check)</tspan></text>
+<text x="18" y="1466"><tspan class="g">+ ~/.agents/skills/ci-setup (codex; link -&gt; ~/agent-skills/skills/ci-setup)</tspan></text>
+<text x="18" y="1486"><tspan class="g">+ ~/.agents/skills/commit (codex; copy, shared skill, manual only)</tspan></text>
+<text x="18" y="1506"><tspan class="g">+ ~/.agents/skills/correct (codex; link -&gt; ~/agent-skills/skills/correct)</tspan></text>
+<text x="18" y="1526"><tspan class="g">+ ~/.agents/skills/db-migrations (codex; link -&gt; ~/agent-skills/skills/db-migrations)</tspan></text>
+<text x="18" y="1546"><tspan class="g">+ ~/.agents/skills/debug (codex; link -&gt; ~/agent-skills/skills/debug)</tspan></text>
+<text x="18" y="1566"><tspan class="g">+ ~/.agents/skills/deps-update (codex; link -&gt; ~/agent-skills/skills/deps-update)</tspan></text>
+<text x="18" y="1586"><tspan class="g">+ ~/.agents/skills/design-review (codex; link -&gt; ~/agent-skills/skills/design-review)</tspan></text>
+<text x="18" y="1606"><tspan class="g">+ ~/.agents/skills/deslop (codex; link -&gt; ~/agent-skills/skills/deslop)</tspan></text>
+<text x="18" y="1626"><tspan class="g">+ ~/.agents/skills/docker (codex; link -&gt; ~/agent-skills/skills/docker)</tspan></text>
+<text x="18" y="1646"><tspan class="g">+ ~/.agents/skills/docs-sync (codex; link -&gt; ~/agent-skills/skills/docs-sync)</tspan></text>
+<text x="18" y="1666"><tspan class="g">+ ~/.agents/skills/e2e-check (codex; link -&gt; ~/agent-skills/skills/e2e-check)</tspan></text>
+<text x="18" y="1686"><tspan class="g">+ ~/.agents/skills/e2e-tests (codex; link -&gt; ~/agent-skills/skills/e2e-tests)</tspan></text>
+<text x="18" y="1706"><tspan class="g">+ ~/.agents/skills/estimate (codex; link -&gt; ~/agent-skills/skills/estimate)</tspan></text>
+<text x="18" y="1726"><tspan class="g">+ ~/.agents/skills/framework-guide (codex; link -&gt; ~/agent-skills/skills/framework-guide)</tspan></text>
+<text x="18" y="1746"><tspan class="g">+ ~/.agents/skills/gate-convention (codex; link -&gt; ~/agent-skills/skills/gate-convention)</tspan></text>
+<text x="18" y="1766"><tspan class="g">+ ~/.agents/skills/guide-tests (codex; link -&gt; ~/agent-skills/skills/guide-tests)</tspan></text>
+<text x="18" y="1786"><tspan class="g">+ ~/.agents/skills/handoff (codex; link -&gt; ~/agent-skills/skills/handoff)</tspan></text>
+<text x="18" y="1806"><tspan class="g">+ ~/.agents/skills/i18n (codex; link -&gt; ~/agent-skills/skills/i18n)</tspan></text>
+<text x="18" y="1826"><tspan class="g">+ ~/.agents/skills/improve (codex; link -&gt; ~/agent-skills/skills/improve)</tspan></text>
+<text x="18" y="1846"><tspan class="g">+ ~/.agents/skills/learn (codex; link -&gt; ~/agent-skills/skills/learn)</tspan></text>
+<text x="18" y="1866"><tspan class="g">+ ~/.agents/skills/load-test (codex; link -&gt; ~/agent-skills/skills/load-test)</tspan></text>
+<text x="18" y="1886"><tspan class="g">+ ~/.agents/skills/merge (codex; copy, shared skill, manual only)</tspan></text>
+<text x="18" y="1906"><tspan class="g">+ ~/.agents/skills/newsletter (codex; copy, shared skill, manual only)</tspan></text>
+<text x="18" y="1926"><tspan class="g">+ ~/.agents/skills/orchestrate (codex; link -&gt; ~/agent-skills/skills/orchestrate)</tspan></text>
+<text x="18" y="1946"><tspan class="g">+ ~/.agents/skills/pagespeed (codex; link -&gt; ~/agent-skills/skills/pagespeed)</tspan></text>
+<text x="18" y="1966"><tspan class="g">+ ~/.agents/skills/perf-backend (codex; link -&gt; ~/agent-skills/skills/perf-backend)</tspan></text>
+<text x="18" y="1986"><tspan class="g">+ ~/.agents/skills/plan (codex; link -&gt; ~/agent-skills/skills/plan)</tspan></text>
+<text x="18" y="2006"><tspan class="g">+ ~/.agents/skills/plan-step (codex; link -&gt; ~/agent-skills/skills/plan-step)</tspan></text>
+<text x="18" y="2026"><tspan class="g">+ ~/.agents/skills/project (codex; link -&gt; ~/agent-skills/skills/project)</tspan></text>
+<text x="18" y="2046"><tspan class="g">+ ~/.agents/skills/project-docs (codex; link -&gt; ~/agent-skills/skills/project-docs)</tspan></text>
+<text x="18" y="2066"><tspan class="g">+ ~/.agents/skills/prove-tests (codex; link -&gt; ~/agent-skills/skills/prove-tests)</tspan></text>
+<text x="18" y="2086"><tspan class="g">+ ~/.agents/skills/record-docs (codex; link -&gt; ~/agent-skills/skills/record-docs)</tspan></text>
+<text x="18" y="2106"><tspan class="g">+ ~/.agents/skills/refactor (codex; link -&gt; ~/agent-skills/skills/refactor)</tspan></text>
+<text x="18" y="2126"><tspan class="g">+ ~/.agents/skills/release (codex; copy, shared skill, manual only)</tspan></text>
+<text x="18" y="2146"><tspan class="g">+ ~/.agents/skills/release-notes (codex; link -&gt; ~/agent-skills/skills/release-notes)</tspan></text>
+<text x="18" y="2166"><tspan class="g">+ ~/.agents/skills/report (codex; link -&gt; ~/agent-skills/skills/report)</tspan></text>
+<text x="18" y="2186"><tspan class="g">+ ~/.agents/skills/review (codex; link -&gt; ~/agent-skills/skills/review)</tspan></text>
+<text x="18" y="2206"><tspan class="g">+ ~/.agents/skills/run-step (codex; copy, shared skill, manual only)</tspan></text>
+<text x="18" y="2226"><tspan class="g">+ ~/.agents/skills/security-audit (codex; link -&gt; ~/agent-skills/skills/security-audit)</tspan></text>
+<text x="18" y="2246"><tspan class="g">+ ~/.agents/skills/seed (codex; link -&gt; ~/agent-skills/skills/seed)</tspan></text>
+<text x="18" y="2266"><tspan class="g">+ ~/.agents/skills/seo-audit (codex; link -&gt; ~/agent-skills/skills/seo-audit)</tspan></text>
+<text x="18" y="2286"><tspan class="g">+ ~/.agents/skills/slice (codex; link -&gt; ~/agent-skills/skills/slice)</tspan></text>
+<text x="18" y="2306"><tspan class="g">+ ~/.agents/skills/spec (codex; link -&gt; ~/agent-skills/skills/spec)</tspan></text>
+<text x="18" y="2326"><tspan class="g">+ ~/.agents/skills/standard (codex; link -&gt; ~/agent-skills/skills/standard)</tspan></text>
+<text x="18" y="2346"><tspan class="g">+ ~/.agents/skills/task (codex; link -&gt; ~/agent-skills/skills/task)</tspan></text>
+<text x="18" y="2366"><tspan class="g">+ ~/.agents/skills/test-loop (codex; link -&gt; ~/agent-skills/skills/test-loop)</tspan></text>
+<text x="18" y="2386"><tspan class="g">+ ~/.agents/skills/token-saver (codex; link -&gt; ~/agent-skills/skills/token-saver)</tspan></text>
+<text x="18" y="2406"><tspan class="g">+ ~/.agents/skills/tracker-write (codex; copy, shared skill, manual only)</tspan></text>
+<text x="18" y="2426"><tspan class="g">+ ~/.agents/skills/train-skills (codex; link -&gt; ~/agent-skills/skills/train-skills)</tspan></text>
+<text x="18" y="2446"><tspan class="g">+ ~/.agents/skills/upgrade (codex; link -&gt; ~/agent-skills/skills/upgrade)</tspan></text>
+<text x="18" y="2466"><tspan class="g">+ ~/.agents/skills/verify (codex; link -&gt; ~/agent-skills/skills/verify)</tspan></text>
+<text x="18" y="2486"><tspan class="g">+ ~/.agents/skills/vet-dependency (codex; link -&gt; ~/agent-skills/skills/vet-dependency)</tspan></text>
+<text x="18" y="2506"><tspan class="g">+ ~/.agents/skills/wcag-audit (codex; link -&gt; ~/agent-skills/skills/wcag-audit)</tspan></text>
+<text x="18" y="2526"><tspan class="g">+ ~/.agents/skills/writing (codex; link -&gt; ~/agent-skills/skills/writing)</tspan></text>
+<text x="18" y="2546"><tspan class="k">120</tspan> change(s).</text>
+<text x="18" y="2566">Try it: claude: /task <tspan class="k">123</tspan> · codex: $task <tspan class="k">123</tspan></text>
+<text x="18" y="2586"><tspan class="a">~/code/shop $ </tspan></text>
 </g></g>
 </svg>

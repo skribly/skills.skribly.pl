@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="574" height="444" viewBox="0 0 574 444">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;fill:#ece9e2;white-space:pre}.a{fill:#f5b653;font-weight:700}.p{fill:#e9cf9c}.k{fill:#ffd27a}.g{fill:#86dca0}.b{fill:#ff9e86;font-weight:700}.h{fill:#f5b653}.d{fill:#a3a7b0}.t{fill:#a3a7b0;font-size:12px}</style>
+<rect width="574" height="444" rx="10" fill="#0c0d10"/>
+<rect x=".5" y=".5" width="573" height="443" rx="10" fill="none" stroke="#2a2e37"/>
+<path d="M0 10a10 10 0 0 1 10-10h554a10 10 0 0 1 10 10v24h-574z" fill="#17181d"/>
+<circle cx="18" cy="17" r="5.5" fill="#3a3d45"/><circle cx="36" cy="17" r="5.5" fill="#3a3d45"/><circle cx="54" cy="17" r="5.5" fill="#3a3d45"/><text class="t" x="287" y="21" text-anchor="middle">agent-skills vet-dependency · ~/code/shop</text>
+<clipPath id="v"><rect x="0" y="51" width="574" height="389"/></clipPath><g clip-path="url(#v)"><g class="v">
+<text x="18" y="66"><tspan class="a">~/code/shop $ </tspan>node</text>
+<text x="18" y="86"><tspan class="a">  </tspan>~/.claude/skills/vet-dependency/scripts/vet.mjs csv-parse</text>
+<text x="18" y="106"><tspan class="a">  </tspan>react-gift-card-fields</text>
+<text x="18" y="126"><tspan class="g">OK</tspan>   npm csv-parse@<tspan class="k">7</tspan>.<tspan class="k">0</tspan>.<tspan class="k">3</tspan>  (<tspan class="k">13</tspan> y old, <tspan class="k">31415736</tspan> downloads a week,</text>
+<text x="18" y="146">  MIT)</text>
+<text x="18" y="166"><tspan class="b">STOP</tspan> npm react-gift-card-fields</text>
+<text x="18" y="186">     - <tspan class="b">does not exist</tspan> in the registry; the name is invented or</text>
+<text x="18" y="206">       misspelt</text>
+<text x="18" y="226"><tspan class="a">~/code/shop $ </tspan></text>
+</g></g>
+</svg>

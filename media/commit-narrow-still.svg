@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="574" height="444" viewBox="0 0 574 444">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;fill:#ece9e2;white-space:pre}.a{fill:#f5b653;font-weight:700}.p{fill:#e9cf9c}.k{fill:#ffd27a}.g{fill:#86dca0}.b{fill:#ff9e86;font-weight:700}.h{fill:#f5b653}.d{fill:#a3a7b0}.t{fill:#a3a7b0;font-size:12px}</style>
+<rect width="574" height="444" rx="10" fill="#0c0d10"/>
+<rect x=".5" y=".5" width="573" height="443" rx="10" fill="none" stroke="#2a2e37"/>
+<path d="M0 10a10 10 0 0 1 10-10h554a10 10 0 0 1 10 10v24h-574z" fill="#17181d"/>
+<circle cx="18" cy="17" r="5.5" fill="#3a3d45"/><circle cx="36" cy="17" r="5.5" fill="#3a3d45"/><circle cx="54" cy="17" r="5.5" fill="#3a3d45"/><text class="t" x="287" y="21" text-anchor="middle">agent-skills commit · ~/code/shop</text>
+<clipPath id="v"><rect x="0" y="51" width="574" height="389"/></clipPath><g clip-path="url(#v)"><g class="v">
+<text x="18" y="66"><tspan class="a">~/code/shop $ </tspan>node</text>
+<text x="18" y="86"><tspan class="a">  </tspan>~/.claude/skills/commit/scripts/convention.mjs</text>
+<text x="18" y="106">Commits analysed: <tspan class="k">5</tspan> (<tspan class="k">5</tspan> by you; using yours)</text>
+<text x="18" y="126">Template: {type}({scope}): {summary}   [conventional; types docs</text>
+<text x="18" y="146">  <tspan class="k">1</tspan>, fix <tspan class="k">1</tspan>, test <tspan class="k">1</tspan>, feat <tspan class="k">1</tspan>, chore <tspan class="k">1</tspan>]</text>
+<text x="18" y="166">Ticket reference: <tspan class="k">60</tspan>% of commits · lowercase start · no trailing</text>
+<text x="18" y="186">  period · English</text>
+<text x="18" y="206">Subject length: median <tspan class="k">41</tspan>, max <tspan class="k">59</tspan> · bodies in <tspan class="k">0</tspan>% of commits</text>
+<text x="18" y="226">Examples:</text>
+<text x="18" y="246">  docs: describe the local setup</text>
+<text x="18" y="266">  fix(checkout): keep the basket after a failed payment (#<tspan class="k">47</tspan>)</text>
+<text x="18" y="286">  test(cart): cover expired gift cards (#<tspan class="k">41</tspan>)</text>
+<text x="18" y="306">  feat(cart): add gift cards (#<tspan class="k">41</tspan>)</text>
+<text x="18" y="326">  chore: start the shop with Vite and React</text>
+<text x="18" y="346"><tspan class="a">~/code/shop $ </tspan></text>
+</g></g>
+</svg>
