@@ -2,7 +2,7 @@
 
 > agent-skills: 60 open source skills for Claude Code, Codex, Cursor, Gemini CLI and 11 more coding agents, with one installer. MIT licence.
 
-agent-skills 0.5.0 has 60 skills and one installer for 15 coding agents. Install it for every agent on the machine with `npx github:skribly/agent-skills install --target all` (Node.js 20 or newer); source and MIT licence: https://github.com/skribly/agent-skills. Codex calls a skill with $name, the other agents with /name. Skribly is an open ecosystem of tools, integrations and apps around AI agents and models, on shared foundations. It is a private, non-commercial project of five co-authors, now open source. Every page is also available in Polish under /pl/.
+agent-skills 0.6.0 has 60 skills and one installer for 15 coding agents. Install it for every agent on the machine with `npx github:skribly/agent-skills install --target all` (Node.js 20 or newer); source and MIT licence: https://github.com/skribly/agent-skills. Codex calls a skill with $name, the other agents with /name. Skribly is an open ecosystem of tools, integrations and apps around AI agents and models, on shared foundations. It is a private, non-commercial project of five co-authors, now open source. Every page is also available in Polish under /pl/.
 
 ## Pages
 
@@ -109,6 +109,7 @@ agent-skills 0.5.0 has 60 skills and one installer for 15 coding agents. Install
 - [agent-skills hooks](https://skills.skribly.pl/commands/#cmd-hooks): git commit-msg hook that strips AI co-author trailers
 - [agent-skills guard](https://skills.skribly.pl/commands/#cmd-guard): say whether the delete guard would stop a command
 - [agent-skills permissions](https://skills.skribly.pl/commands/#cmd-permissions): allow lists of read-only commands (git status, diff, log, grep and the profile's test, lint, typecheck) for claude, codex, gemini, opencode
+- [agent-skills mcp](https://skills.skribly.pl/commands/#cmd-mcp): local MCP server on stdin and stdout with three read-only tools: list the skills, describe one, validate a skill (of this repository or of the project)
 - [agent-skills mcp-smoke](https://skills.skribly.pl/commands/#cmd-mcp-smoke): start each MCP server the project configures (.mcp.json and the agents' MCP files), list its tools, call one read-only tool, stop it
 - [agent-skills statusline](https://skills.skribly.pl/commands/#cmd-statusline): one short line: agent, model, branch, task of .tasks/, session tokens (reads Claude Code's status JSON on stdin; Codex tokens from its sessions)
 - [agent-skills config](https://skills.skribly.pl/commands/#cmd-config): Claude Code co-author trailer and PR footer
