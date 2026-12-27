@@ -141,7 +141,7 @@ var e = {
 		},
 		url: {
 			en: `https://agent.skribly.pl/`,
-			pl: `https://agent.skribly.pl/`
+			pl: `https://agent.skribly.pl/pl/`
 		},
 		...e.agent
 	},
@@ -183,7 +183,7 @@ var e = {
 		},
 		url: {
 			en: `https://docs.skribly.pl/`,
-			pl: `https://docs.skribly.pl/`
+			pl: `https://docs.skribly.pl/pl/`
 		},
 		...e.docs
 	},
@@ -197,7 +197,7 @@ var e = {
 		},
 		url: {
 			en: `https://ui.skribly.pl/`,
-			pl: `https://ui.skribly.pl/`
+			pl: `https://ui.skribly.pl/pl/`
 		},
 		...e.ui
 	}
@@ -206,10 +206,13 @@ t.newsletter, { ...e.newsletter };
 var a = (e) => ({
 	en: `https://${e}.${n}/`,
 	pl: `https://${e}.${n}/pl/`
+}), o = (e) => ({
+	en: `https://${e}.${n}/`,
+	pl: `https://${e}.${n}/`
 });
-a(`help`), a(`blog`), t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), a(`dc`), t.feedback, a(`feedback`);
-var o = (e, t) => {
-	let { name: n, short: r, tag: i, url: a } = s(e);
+a(`help`), a(`blog`), t.status, a(`status`), t.trust, a(`trust`), t.tools, a(`tools`), t.projects, a(`projects`), t.feedback, a(`feedback`), a(`dc`);
+var s = (e, t) => {
+	let { name: n, short: r, tag: i, url: a } = c(e);
 	return {
 		id: e,
 		name: n,
@@ -220,26 +223,26 @@ var o = (e, t) => {
 		...t
 	};
 };
-o(`skribly`, {}), o(`agent`, {
+s(`skribly`, {}), s(`agent`, {
 	status: `released`,
-	version: `1.2.0`
-}), o(`skills`, {
+	version: `1.3.0`
+}), s(`skills`, {
 	status: `released`,
-	version: `0.5.0`
-}), `${r}`, `${r}`, o(`tracker`, {
+	version: `0.6.0`
+}), `${r}`, `${r}`, s(`tracker`, {
 	status: `live`,
 	tag: {
 		en: `Issues for people and agents, rebuilt on Node.js`,
 		pl: `Zgłoszenia dla ludzi i agentów, przebudowane na Node.js`
 	}
-}), t.hub, a(`hub`), t.id, a(`id`), t.api, a(`api`), o(`docs`, { status: `live` }), t.core, o(`ui`, { status: `live` });
-function s(e) {
+}), t.hub, o(`hub`), t.id, o(`id`), t.api, o(`api`), s(`docs`, { status: `live` }), t.core, s(`ui`, { status: `live` });
+function c(e) {
 	let t = i.find((t) => t.id === e);
 	if (!t) throw Error(`Unknown Skribly product: ${e}`);
 	return t;
 }
-var c = 31536e3;
-function l(e, t) {
+var l = 31536e3;
+function u(e, t) {
 	for (let n of e.split(`;`)) {
 		let [e, ...r] = n.trim().split(`=`);
 		if (e === t) try {
@@ -250,11 +253,11 @@ function l(e, t) {
 	}
 	return null;
 }
-function u(e) {
+function d(e) {
 	let t = e.toLowerCase();
 	if (t === `skribly.pl` || t.endsWith(`.skribly.pl`)) return `.${n}`;
 }
-function d(e, t, { domain: n, secure: r, maxAge: i = c } = {}) {
+function f(e, t, { domain: n, secure: r, maxAge: i = l } = {}) {
 	return [
 		`${e}=${encodeURIComponent(t)}`,
 		`Path=/`,
@@ -264,30 +267,30 @@ function d(e, t, { domain: n, secure: r, maxAge: i = c } = {}) {
 		r ? `Secure` : ``
 	].filter(Boolean).join(`; `);
 }
-function f(e, t, n) {
+function p(e, t, n) {
 	let r = e.defaultView?.location;
-	e.cookie = d(t, n, {
-		domain: u(r?.hostname ?? ``),
+	e.cookie = f(t, n, {
+		domain: d(r?.hostname ?? ``),
 		secure: r?.protocol === `https:`
 	});
 }
-function p(e = globalThis.window) {
+function m(e = globalThis.window) {
 	try {
 		return e?.localStorage ?? null;
 	} catch {
 		return null;
 	}
 }
-function m(e, t) {
+function h(e, t) {
 	try {
 		return e?.getItem(t) ?? null;
 	} catch {
 		return null;
 	}
 }
-function h(e, t, n) {
+function g(e, t, n) {
 	try {
 		e?.setItem(t, n);
 	} catch {}
 }
-export { h as a, f as i, l as n, m as r, p as t };
+export { g as a, p as i, u as n, h as r, m as t };
