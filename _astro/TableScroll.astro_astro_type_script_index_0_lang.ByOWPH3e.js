@@ -1,4 +1,4 @@
-import { n as e } from "./strings.C1POu10y.js";
+import { n as e } from "./strings.Cra35IUE.js";
 var t = `table`, n = 0;
 function r(e) {
 	return e.documentElement.lang.toLowerCase().startsWith(`pl`) ? `pl` : `en`;

@@ -228,7 +228,7 @@ s(`skribly`, {}), s(`agent`, {
 	version: `1.3.0`
 }), s(`skills`, {
 	status: `released`,
-	version: `0.6.0`
+	version: `0.7.0`
 }), `${r}`, `${r}`, s(`tracker`, {
 	status: `live`,
 	tag: {
