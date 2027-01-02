@@ -1,4 +1,4 @@
-import { a as e, i as t, n, r, t as i } from "./cookie.Yauq4D8e.js";
+import { a as e, i as t, n, r, t as i } from "./cookie.QShP9KB6.js";
 import { n as a } from "./motion.DMAhcwwu.js";
 var o = `sk-theme`, s = `sk-theme-change`, c = [
 	`light`,

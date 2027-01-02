@@ -225,7 +225,7 @@ var s = (e, t) => {
 };
 s(`skribly`, {}), s(`agent`, {
 	status: `released`,
-	version: `1.4.1`
+	version: `1.5.0`
 }), s(`skills`, {
 	status: `released`,
 	version: `0.7.0`
